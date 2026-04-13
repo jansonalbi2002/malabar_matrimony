@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold: #D4AF37;
+  --color-green: #013220;
+  --color-ivory: #F5F5F0;
+  
+  --font-sans: "Poppins", "Montserrat", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-ivory text-gray-900 font-sans antialiased;
+  }
+}
+
+/* Custom Kasavu Pattern (subtle off-white gold patterned border effect placeholder) */
+.kasavu-border {
+  border-bottom: 4px solid var(--color-gold);
+  border-top: 4px solid var(--color-gold);
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Glassmorphism utilities */
+.glass {
+  @apply bg-white/70 backdrop-blur-md border border-white/20 shadow-lg;
+}
+
+.glass-dark {
+  @apply bg-green/90 backdrop-blur-md border border-green/20 shadow-xl;
+}
